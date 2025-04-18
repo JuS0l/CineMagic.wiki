@@ -14,7 +14,31 @@ Image: Para representar o logotipo no centro da tela (Obs: o logotipo e o nome d
 
 - Já aqui, temos a tela de menu que aparecerá logo após a tela inicial, sendo a tela que fala sobre o gênero principal da aplicação, podendo ser acessada também pelo primeiro ícone da barra de navegação superior, essa tela contém o título do gênero, sendo ele “Fantasia”, junto com uma descrição sobre o gênero dentro do cinema. Logo abaixo da descrição, temos os principais atores e atrizes do gênero Fantasia, e os diretores que dirigiram filmes marcantes, juntos dos respectivos filmes, englobando caraterísticas gerais nessa página, sobre todo este gênero cinematográfico.
 
-- **Widgets utilizados**: Image, Text, ElevatedButton, SearchBar, DraggableScrollableSheet e IconButton.
+- **Widgets utilizados**:
+
+**Container:** Para agrupar elementos visuais, como os filmes e outros elementos. 
+
+**Row:** Para alinhar os filmes horizontalmente em fileiras. 
+
+**listView:** permite que o arquivo seja mais longo, permitindo a rolagem do arquivo de filmes. 
+
+**Coluna:** para alinhar as fileiras de filmes uma em cima da outra, de maneira vertical. 
+
+**gridView:** para organizar os filmes em formato de grade, comum em aplicativos e streamings. 
+
+**Image:** utilizada para definir a imagem que será utilizada na capa dos filmes em destaque. 
+
+**Text:** Utilizado em elementos como o nome dos filmes. 
+
+**Button:** utilizado nos botões presentes na barra de navegação superior. 
+
+**AppBar:** Utilizado para a barra de navegação superior, como o nome do aplicativo, barra de pesquisa e botões para a navegação de tela. 
+
+**SingleChildScrollView:** Utilizado para permitir que a tela seja rolável e haja mais arquivos de filmes verticalmente. 
+
+**TextField:** Utiliza um campo para inserir o texto, usado no elemento da barra de pesquisa. 
+
+**Icon:** Utilizados em ícones como a lupa da barra de pesquisa, setas usadas e outros elementos visuais da página. 
 
 ## Tela Cinema Nacional
 
