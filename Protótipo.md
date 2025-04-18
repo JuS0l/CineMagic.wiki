@@ -6,7 +6,7 @@
 
 - **Widgets utilizados**:
 
-Image: Para representar o logotipo no centro da tela (Obs: o logotipo e o nome do aplicativo serão imagens)
+**Image:** Para representar o logotipo no centro da tela (Obs: o logotipo e o nome do aplicativo serão imagens)
 
 ## Tela de Menu
 
