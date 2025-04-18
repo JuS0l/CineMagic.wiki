@@ -1,1 +1,0 @@
-- Os Widgets utilizados na aplicação foram:
