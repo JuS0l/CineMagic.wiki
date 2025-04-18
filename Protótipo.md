@@ -17,10 +17,15 @@ Image: Para representar o logotipo no centro da tela (Obs: o logotipo e o nome d
 - **Widgets utilizados**:
 
 **Column:** para alinhar as informações, de maneira vertical.
+
 **Text:** Utilizada em elementos como a descrição e os autores e diretores gerais.
+
 **Button:** utilizado nos botões presentes na barra de navegação superior. 
+
 **AppBar:** Utilizado para a barra de navegação superior, como  botões para a navegação de tela. 
+
 **SingleChildScrollView:** Utilizado para permitir que a tela seja rolável e haja mais texto verticalmente.
+
 **Icon:** Utilizados na appbar e outros elementos visuais da página.
 
 ## Tela Cinema Nacional
@@ -29,7 +34,27 @@ Image: Para representar o logotipo no centro da tela (Obs: o logotipo e o nome d
 
 - Essa tela fala sobre o gênero fantasia e seus filmes dentro do cinema Nacional, sendo acessada pelo segundo ícone da barra de navegação superior, com uma descrição geral sobre o cinema nacional em relação aos filmes de fantasia e suas características, uma breve descrição da linha do tempo desses filmes nacionais do gênero, com fases e produções típicas por período, além de uma fileira de filmes nacionais com o tema do app, abaixo da linha do tempo, que ao serem clicados, irão redirecionar para a página de descrição dos filmes.
 
-- **Widgets utilizados**: SearchBar, Text, Image e IconButton
+- **Widgets utilizados**
+
+**Column:** para alinhar as informações, de maneira vertical. 
+
+**Text:** Utilizada em elementos como a descrição do cinema nacional e linha do tempo. 
+
+**Button:** utilizado nos botões presentes na barra de navegação superior.  
+
+**AppBar:** Utilizado para a barra de navegação superior, como  botões para a navegação de tela.  
+
+**SingleChildScrollView:** Utilizado para permitir que a tela seja rolável e haja mais texto verticalmente. 
+
+**Icon:** Utilizados na appbar e outros elementos visuais da página. 
+
+**Row:** Para alinhar os filmeshorizontalmente em fileiras.  
+
+**listView:** permite que o arquivo seja mais longo, permitindo a rolagem do arquivo de filmes. 
+
+**Image:** utilizada para definir a imagem que será utilizada no carrossel e na capa dos filmes. 
+
+**Button:** Utilizados para clicar nos filmes em destaque.
 
 ## Tela Filmes
 
