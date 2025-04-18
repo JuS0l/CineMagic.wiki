@@ -1,6 +1,6 @@
 ## Tela Inicial
 
-<img src = "" width = "360px" height = "800px"/>
+<img src = "https://github.com/user-attachments/assets/fdee056d-6c23-48a5-8233-0712afb1bc8e" width = "360px" height = "800px"/>
 
 - Aqui temos a tela inicial, que será uma tela de abertura com as cores e logo da aplicação, que durará alguns segundos até transitar para a tela de menu da aplicação.
 
