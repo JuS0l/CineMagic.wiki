@@ -4,7 +4,9 @@
 
 - Aqui temos a tela inicial, que será uma tela de abertura com as cores e logo da aplicação, que durará alguns segundos até transitar para a tela de menu da aplicação.
 
-- **Widgets utilizados**: Image e Text.
+- **Widgets utilizados**:
+
+Image: Para representar o logotipo no centro da tela (Obs: o logotipo e o nome do aplicativo serão imagens)
 
 ## Tela de Menu
 
